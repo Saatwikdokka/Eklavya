@@ -1,0 +1,213 @@
+/* Global layout */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  background: #fbdcd2;
+  overflow: hidden;
+  font-family: "Montserrat", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Game container - FIXED for full coverage */
+#game-container {
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #fbdcd2;
+}
+
+#game-container canvas {
+  display: block;
+  margin: 0 auto;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain;
+}
+
+/* Corner Buttons */
+.corner-btn {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  font-family: Arial, sans-serif;
+}
+
+.corner-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.corner-btn:active {
+  transform: scale(0.95);
+}
+
+/* Pause Button (Top Left) */
+.top-left {
+  top: 20px;
+  left: 20px;
+  background: linear-gradient(135deg, #7b68ee, #9370db);
+}
+
+.pause-icon {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.pause-bar {
+  width: 8px;
+  height: 24px;
+  background: white;
+  border-radius: 2px;
+}
+
+/* Help Button (Top Right) */
+.top-right {
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #4ade80, #22c55e);
+}
+
+.help-icon {
+  font-size: 36px;
+  font-weight: bold;
+  color: white;
+  line-height: 1;
+}
+
+/* Fullscreen Button (Bottom Right) */
+.bottom-right {
+  bottom: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #60a5fa, #3b82f6);
+  font-size: 28px;
+  color: white;
+}
+
+.fullscreen-icon {
+  display: block;
+  line-height: 1;
+}
+
+/* Remove UI overlay styles - now handled in Phaser */
+.ui-overlay {
+  display: none;
+  pointer-events: none;
+}
+
+/* Font settings */
+body, canvas, div, button {
+  font-family: "Montserrat", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .corner-btn {
+    width: 55px;
+    height: 55px;
+  }
+  
+  .pause-bar {
+    width: 7px;
+    height: 22px;
+  }
+  
+  .help-icon {
+    font-size: 32px;
+  }
+  
+  .fullscreen-icon {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 768px) {
+  .corner-btn {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .top-left, .top-right {
+    top: 15px;
+  }
+  
+  .top-left {
+    left: 15px;
+  }
+  
+  .top-right {
+    right: 15px;
+  }
+  
+  .bottom-right {
+    bottom: 15px;
+    right: 15px;
+  }
+  
+  .pause-bar {
+    width: 6px;
+    height: 20px;
+  }
+  
+  .help-icon {
+    font-size: 28px;
+  }
+  
+  .fullscreen-icon {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .corner-btn {
+    width: 45px;
+    height: 45px;
+  }
+  
+  .pause-bar {
+    width: 5px;
+    height: 18px;
+  }
+  
+  .help-icon {
+    font-size: 24px;
+  }
+  
+  .fullscreen-icon {
+    font-size: 20px;
+  }
+}
+
+/* Smooth transitions */
+* {
+  box-sizing: border-box;
+}
+
+/* Prevent text selection on game elements */
+canvas {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}

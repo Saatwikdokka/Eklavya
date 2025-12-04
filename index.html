@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>JUST DIVIDE</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  
+  <!-- Iconify for icons -->
+  <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Pause Button (Top Left) -->
+  <button id="pause-btn" class="corner-btn top-left">
+    <div class="pause-icon">
+      <div class="pause-bar"></div>
+      <div class="pause-bar"></div>
+    </div>
+  </button>
+
+  <!-- Help Button (Top Right) -->
+  <button id="help-btn" class="corner-btn top-right">
+    <span class="help-icon">?</span>
+  </button>
+
+  <!-- Fullscreen Button (Bottom Right) -->
+  <button id="fullscreen-btn" class="corner-btn bottom-right">
+    <span class="fullscreen-icon">⛶</span>
+  </button>
+
+  <div id="game-container"></div>
+
+  <!-- Phaser -->
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
