@@ -1,4 +1,4 @@
-// main.js - CORRECTED VERSION with Full Background & Visible Calculations
+// main.js 
 const DESIGN_WIDTH = 1440;
 const DESIGN_HEIGHT = 1024;
 
